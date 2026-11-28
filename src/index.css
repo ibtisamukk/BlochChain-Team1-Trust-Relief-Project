@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-ivory-base text-ink-primary antialiased selection:bg-heritage-700 selection:text-white;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
+
+/* Precious Editorial Porcelain Card */
+.trf-card {
+  @apply bg-ivory-paper border border-ivory-border rounded-2xl shadow-precious transition-all duration-300;
+}
+
+.trf-card-interactive:hover {
+  @apply border-ivory-border-strong shadow-precious-hover -translate-y-0.5;
+}
+
+/* Delicate Gold & Heritage Hairline Badge */
+.trf-badge {
+  @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium border border-ivory-border bg-ivory-sand text-ink-secondary;
+}
+
+.trf-badge-gold {
+  @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium border border-gold-200 bg-gold-50 text-gold-600;
+}
+
+/* Soft Warm Paper Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FAF8F3;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D8CFBE;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #BFB39D;
+}
